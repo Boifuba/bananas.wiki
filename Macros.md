@@ -31,4 +31,17 @@ d.render(true);
 ```
 ## Change scene light to torch
 
+```js
 await canvas.lighting.updateAll({"config.animation.type": "torch",  "config.animation.intensity": 2, "config.animation.speed": 5});
+```
+
+### Create a Bubble message from table
+
+```js
+const draw = await game.tables.getName("Xingamentos").draw({displayChat: false});
+const content = draw.results[0].getChatText();
+await ChatMessage.create({
+  content,
+  speaker: ChatMessage.getSpeaker({actor: character})
+}, {chatBubble: true});
+```
