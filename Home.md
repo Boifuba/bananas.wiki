@@ -65,8 +65,8 @@ This will list all players with skills that begin with "Survival" in the name. T
 <br><br><br>
 
 <div align="center">
-    <img src="https://user-images.githubusercontent.com/21176804/212777734-b3f9efd7-751d-40a7-85d3-ea89c8692721.png" width="250"  style="margin:5px"/>
-    <img src="https://user-images.githubusercontent.com/21176804/212777771-dc21c2df-6693-46fe-96d9-f05e1dd4ab8d.png" width="250"  style="margin:5px"/>
+    <img src="https://user-images.githubusercontent.com/21176804/212777734-b3f9efd7-751d-40a7-85d3-ea89c8692721.png" width="350"  style="margin:5px"/>
+    <img src="https://user-images.githubusercontent.com/21176804/212777771-dc21c2df-6693-46fe-96d9-f05e1dd4ab8d.png" width="350"  style="margin:5px"/>
 </div>
 
 
