@@ -1,4 +1,4 @@
-### List all active modules
+## List all active modules
 
 ```js
 let mods = '';
