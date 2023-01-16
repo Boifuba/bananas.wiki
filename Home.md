@@ -4,7 +4,7 @@ This module was created with a set of tools that I use in my games. It is focuse
 
 The commands are listed below with their features and functionalities.
 
-# Dodge
+# dodge
 <br><br>
 <br>
 
