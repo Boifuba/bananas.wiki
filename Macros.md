@@ -29,3 +29,6 @@ let d = new Dialog({
 
 d.render(true);
 ```
+## Change scene light to torch
+
+await canvas.lighting.updateAll({"config.animation.type": "torch",  "config.animation.intensity": 2, "config.animation.speed": 5});
