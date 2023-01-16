@@ -13,7 +13,7 @@ The dodge command shows in the chatlog some possible dodge maneuvers. They are m
 
 The player must select his character and choose an option. More than one player can choose without problems if someone has clicked before, this avoids having to call the function every time during a combat.
 
-# /has
+# has
 
 The has command searches the player's inventory for a given item, returning the name of the person who owns the item, the number of items he has and the number of items the group has.
 
