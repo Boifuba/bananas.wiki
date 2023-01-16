@@ -57,5 +57,22 @@ This will list all players with skills that begin with "Survival" in the name. T
   <img src="https://user-images.githubusercontent.com/21176804/212770202-b1343789-bffc-4293-bef9-a66e5a3e6958.png"/>
 </p>
 <br><br><br>
+# odds
+<br><br><br>
+![image](https://user-images.githubusercontent.com/21176804/212777734-b3f9efd7-751d-40a7-85d3-ea89c8692721.png)
+![image](https://user-images.githubusercontent.com/21176804/212777771-dc21c2df-6693-46fe-96d9-f05e1dd4ab8d.png)
 
-UNDER CONSTRUCTION
+
+The /odds command is a useful tool when your players ask you a question and you need to roll randomly to determine if something will happen or if it exists. For example:
+
+"Game Master, is there a screwdriver in this room by any chance? Or, what is the chance of an attack happening here?"
+
+To use the command, simply type /odds <args>. For example:
+
+If you want something to have a 70% chance of happening, type:
+
+/odds 70
+
+An image will appear in the chat indicating the success or failure.
+
+Note: In the future, I plan to add an option to return text only or change images.
