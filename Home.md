@@ -3,7 +3,7 @@ This module was created with a set of tools that I use in my games. It is focuse
 `/command <args>`
 
 The commands are listed below with the features and functionalities.
-# /dodge
+# dodge
 <br>
 <p align="center">
   <img src="https://user-images.githubusercontent.com/21176804/212767031-2fdeb480-465b-4fe3-b4fb-7e05a8ec7d67.png"/>
@@ -19,7 +19,7 @@ The has command searches the player's inventory for a given item, returning the 
 
 Select all tokens you want to search for items and type:
 
-`/has Item name`
+`has Item name`
 
 
 <p align="center">
