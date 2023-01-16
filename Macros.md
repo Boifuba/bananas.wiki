@@ -35,7 +35,7 @@ d.render(true);
 await canvas.lighting.updateAll({"config.animation.type": "torch",  "config.animation.intensity": 2, "config.animation.speed": 5});
 ```
 
-### Create a Bubble message from table
+## Create a Bubble message from table
 
 ```js
 const draw = await game.tables.getName("Xingamentos").draw({displayChat: false});
@@ -44,4 +44,11 @@ await ChatMessage.create({
   content,
   speaker: ChatMessage.getSpeaker({actor: character})
 }, {chatBubble: true});
+```
+## Change all tokens sizes
+```js
+tokens = canvas.tokens.controlled
+for (let token of tokens) {
+token.document.update({scale: 1.2})
+}
 ```
