@@ -90,6 +90,6 @@ If you want something to have a 70% chance of happening, type:
 
 An image will appear in the chat indicating the success or failure.
 
-Note: In the future, I plan to add an option to return text only or change images.
+> Note: In the future, I plan to add an option to return text only or change images.
 
 # UNDER CONTRUCTION
