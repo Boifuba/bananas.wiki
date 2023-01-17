@@ -52,3 +52,11 @@ for (let token of tokens) {
 token.document.update({scale: 1.2})
 }
 ```
+Change all icons from item inside a folder
+```js
+const folder = game.folders.get("GV4NnxGM9tf8lz65");
+const img = "worlds/japao/assets/japan_18276.png";
+const items = game.items.filter(i => i.folder === folder);
+const updates = items.map(i => ({_id: i.id, img}));
+await Item.updateDocuments(updates);
+```
